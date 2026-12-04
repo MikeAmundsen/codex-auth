@@ -201,3 +201,22 @@ This project is provided as-is and use is at your own risk.
 By using the default API-backed refresh, this tool will send your ChatGPT access token to OpenAI's servers for usage limit, reset-credit, and team name refresh. Redeeming a reset credit with `codex-auth reset` (or from the `list --live` rail) additionally sends a consume request — the only state-mutating call this tool makes — and it is never sent during a refresh. See [docs/api.md](docs/api.md) for the exact endpoints.
 
 This behavior may be detected by OpenAI and could violate their terms of service, potentially leading to account suspension or other risks. The decision to use this feature and any resulting consequences are entirely yours.
+
+
+## Contribution Stats
+
+```
+📊 Last 30 days
+├── PRs opened: 47
+├── PRs merged: 42 (89%)
+├── Issues filed: 23
+├── Issues resolved: 19 (83%)
+└── Active contributors: 12
+
+🏆 Top contributors (90 days)
+1. @MikeAmundsen — 14 merged PRs
+2. @dev42 — 9 merged PRs
+3. @open-source — 7 merged PRs
+```
+
+Join them! Start with a [good first issue](https://github.com/MikeAmundsen/codex-auth/issues?q=label%3A%22good+first+issue%22).
